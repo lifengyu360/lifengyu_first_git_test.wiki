@@ -41,7 +41,7 @@ void quick_sort1(int *s, int l, int r)
 }
 
 =====================================================================================================================================================================
-2。 冒泡排序
+# 2。 冒泡排序
     vector<int> getLeastNumbers(vector<int>& arr, int k) {
         vector<int> result;
          for(int i = 0; i < arr.size(); i++){
@@ -64,7 +64,7 @@ void quick_sort1(int *s, int l, int r)
     }
 =====================================================================================================================================================================
 
-2. 选择排序
+# 2. 选择排序
     //选择排序  每次选择一个最新的
     vector<int> sortArray(vector<int>& nums) {
         for (int i = 0; i < nums.size(); i++){
@@ -84,7 +84,7 @@ void quick_sort1(int *s, int l, int r)
  
     }
 
-3. 选择排序new
+# 3. 选择排序new
   //选择排序  每次选择一个最新的
     vector<int> sortArray(vector<int>& nums) {
         int begin = 0;
@@ -135,7 +135,7 @@ void quick_sort1(int *s, int l, int r)
     }
 
 ==============================================================================
-4. 插入排序
+# 4. 插入排序
 class Solution {
    public int[] sortArray(int[] nums) {
        insertSort(nums);
@@ -160,7 +160,7 @@ class Solution {
 }
 
 ======================================================================
-5. 堆排序(先构建一个堆，然后拿掉0个元素，继续调整堆，直到拿完所有的元素)
+# 5. 堆排序(先构建一个堆，然后拿掉0个元素，继续调整堆，直到拿完所有的元素)
 public static void heapSort(int[] arr) {
     // （1）构建初始大顶堆
     buildMaxHeap(arr);
