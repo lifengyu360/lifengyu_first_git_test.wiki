@@ -1,5 +1,6 @@
 1. 快速排序
 
+
 int AdjustArray(int *s, int l, int r) //返回调整后基准数的位置
 {
     int i = l, j = r;
