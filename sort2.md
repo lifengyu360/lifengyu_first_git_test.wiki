@@ -2,9 +2,13 @@
 
 
 int AdjustArray(int *s, int l, int r) //返回调整后基准数的位置
+
 {
+
     int i = l, j = r;
+
     int x = s[l]; //s[l]即s[i]就是第一个坑
+
     while (i < j)
     {
         // 从右向左找小于x的数来填s[i]
@@ -43,26 +47,17 @@ void quick_sort1(int *s, int l, int r)
 
 =====================================================================================================================================================================
 # 2。 冒泡排序
-    vector<int> getLeastNumbers(vector<int>& arr, int k) {
-        vector<int> result;
-         for(int i = 0; i < arr.size(); i++){
-             int find_index = 0;
-             for (int j = 0; j < arr.size() - i; j++){
-                 if (arr[j] > arr[find_index]) {
-                     find_index = j; 
-                 } 
-             }
-            int tmp = arr[find_index];
-            arr[find_index] =  arr[arr.size() - i -1] ;
-            arr[arr.size() - i -1] = tmp;
-         }
-
-        for (int i = 0;  i < k; i++) { 
-             result.push_back(arr[i]);
-        }
-        return result;
-       
-    }
+   for (i = 0; i<N - 1; i++) { //控制n-1趟冒泡
+	for (j = 0; j<N - 1 - i; j++)
+	{
+		if (a[j]>a[j + 1]) { //比较相邻的两个元素
+			int tmp; //临时变量
+			tmp = a[j]; //交换
+			a[j] = a[j + 1];
+			a[j + 1] = tmp;
+		}
+	}
+}
 =====================================================================================================================================================================
 
 # 2. 选择排序
