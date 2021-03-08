@@ -36,8 +36,11 @@ int AdjustArray(int *s, int l, int r) //返回调整后基准数的位置
 }
 
 void quick_sort1(int *s, int l, int r)
+
 {
+
     if (l < r)
+
     {
         int i = AdjustArray(s, l, r);//先成挖坑填数法调整s[]
         quick_sort1(s, l, i - 1); // 递归调用 
