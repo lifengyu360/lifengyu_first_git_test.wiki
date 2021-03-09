@@ -44,8 +44,10 @@ public:
 		}
 	}
 private:
+
 	int capacity;
-	list<Node> cacheList;
+	
+        list<Node> cacheList;
 
 	unordered_map<int, list<Node>::iterator> cacheMap;
 
