@@ -10,7 +10,10 @@ private:
 		Node(int k,int v):key(k),value(v){}
 	};
 public:
-	LRUCache(int c):capacity(c) {}
+	LRUCache(int c):capacity(c)
+ {
+
+ }
 	
 	int get(int key){
 		if (cacheMap.find(key) == cacheMap.end())
