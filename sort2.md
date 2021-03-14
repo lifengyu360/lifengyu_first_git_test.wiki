@@ -141,13 +141,18 @@ void quick_sort1(int *s, int l, int r)
 
 ==============================================================================
 # 4. 插入排序
+
 class Solution {
+
    public int[] sortArray(int[] nums) {
+
        insertSort(nums);
        return nums;
+
    }
 
    public static void insertSort(int[] arr) {
+
        // 从第二个数开始，往前插入数字
        for (int i = 1; i < arr.length; i++) {
            int currentNumber = arr[i];
