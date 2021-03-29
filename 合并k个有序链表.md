@@ -1,6 +1,9 @@
 class Solution {
+
 public:
+
     struct Status {
+
         int val;
         ListNode *ptr;
         bool operator < (const Status &rhs) const {
