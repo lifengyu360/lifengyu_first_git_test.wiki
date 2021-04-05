@@ -1,5 +1,5 @@
 class Solution {
-
+//先排序 然后连续找两个成对中的最小的即可
 public:
 
     int arrayPairSum(vector<int>& nums) {
