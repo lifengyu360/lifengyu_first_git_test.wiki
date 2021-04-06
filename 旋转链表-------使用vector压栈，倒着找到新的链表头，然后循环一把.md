@@ -1,48 +1,52 @@
 给定一个链表，旋转链表，将链表每个节点向右移动 k 个位置，其中 k 是非负数。
-class Solution 
-{
+/**
+
+ * Definition for singly-linked list.
+ * struct ListNode {
+ *     int val;
+ *     ListNode *next;
+ *     ListNode() : val(0), next(nullptr) {}
+ *     ListNode(int x) : val(x), next(nullptr) {}
+ *     ListNode(int x, ListNode *next) : val(x), next(next) {}
+ * };
+
+
+ */
+
+class Solution {
+
 
 public:
 
     ListNode* rotateRight(ListNode* head, int k) {
-        if ((head == nullptr)
-            || (head->next == nullptr)||(k==0)){
+        if ( head == nullptr 
+             || (k == 0) 
+             || (head->next == nullptr)) {
             return head;
         }
-        
-        vector <ListNode *> all;
-        ListNode *pst = head;
-        while(pst!=NULL){
-           all.push_back(pst);
-           pst = pst->next;
-        }
-        int index = all.size() - 1; 
-        
-        //找到序号 就是找到链表头
-        while(k > 1 ){
-            if (index  == 0) {
-                index = all.size() - 1;
-            }else {
-                index = index - 1;
-            }
-            k--;
-        }
-
-        ListNode *head_new = all[index];
-        ListNode* tail = head_new;
-        while (tail->next!= NULL){
+        ListNode *tail = head;
+        int total = 1;
+        while (tail->next){
+            total++;
             tail = tail->next;
         }
         tail->next = head;
-        while (head->next != head_new){
-             head = head->next;
+
+        k = k%total;
+        int num = total - k;//3
+        if (num == 0){
+            return head;
         }
-        head->next = NULL;
 
-        
+        ListNode *tmp = head;
+        ListNode *tmp_pre = nullptr;
+        while (num > 0 ){
+            tmp_pre = tmp;
+            tmp = tmp->next;
+            num--; 
+        }
 
-        return head_new;
-
-
+        tmp_pre->next = NULL;
+        return tmp;
     }
 };
