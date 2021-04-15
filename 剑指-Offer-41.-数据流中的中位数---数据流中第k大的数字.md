@@ -52,6 +52,25 @@ public:
         int mid1 = maxheap.top(), mid2 = minheap.top();
         return maxSize == minSize ? ((mid1 + mid2) * 0.5) : mid2;
     }
+
+////////////
+ ////////////////////////////////////////////////////////////////////////////
+    // 第k个大的数字 左边大顶堆k个数字   后边不停涨就可以了
+    void addNumK(int num) {
+        if(maxheap.size() < k) {
+            maxheap.push(num);
+        }
+        else {
+            minheap.push(num);
+            minheap.push(maxheap.top());
+            maxheap.pop();
+            maxheap.push(minheap.top());            
+        }
+    }
+   double findMedian() {
+        return maxheap.top();
+    }
+    ////////////////////////////===========
 };
 
 /**
