@@ -56,9 +56,13 @@ public:
 ////////////
  ////////////////////////////////////////////////////////////////////////////
     // 第k个大的数字 左边大顶堆k个数字   后边不停涨就可以了
+
     void addNumK(int num) {
+
         if(maxheap.size() < k) {
+
             maxheap.push(num);
+
         }
         else {
             minheap.push(num);
