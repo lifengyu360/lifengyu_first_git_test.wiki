@@ -57,8 +57,11 @@ int my_atoi(const char* pstr)
 }
 
 int myAtoi(string s) {
+
     const char *tmp = s.c_str();
+
     return my_atoi(tmp);
+
 }
 
 };
