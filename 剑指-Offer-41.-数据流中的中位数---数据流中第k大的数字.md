@@ -71,9 +71,13 @@ public:
             maxheap.push(minheap.top());            
         }
     }
+
    double findMedian() {
+
         return maxheap.top();
+
     }
+
     ////////////////////////////===========
 };
 
